@@ -47,3 +47,6 @@ The logistic regression model achieved an ROC-AUC of approximately 0.846 on the 
 
 The analysis identifies associations rather than proving that marketing caused additional purchases. A future marketing experiment should randomly assign customers within each segment to treatment and control groups and compare incremental return rates and spending.
 
+## Live Report
+
+[View the live HTML report](https://sujar123.github.io/customer-segmentation-retention-marketing/project_3_report.html)
